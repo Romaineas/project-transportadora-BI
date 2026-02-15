@@ -1,0 +1,148 @@
+# ===================================
+# Requirements - Transportadora BI Project
+# ===================================
+# Python 3.8+ é recomendado
+# Instale com: pip install -r requirements.txt
+
+# ===================================
+# Conexão e Dados
+# ===================================
+# Conexão com SQL Server
+pyodbc==4.0.39
+sqlalchemy==2.0.23
+pymssql==2.2.10
+
+# Manipulação de dados
+pandas==2.1.3
+numpy==1.26.2
+openpyxl==3.10.10
+
+# ===================================
+# Power BI
+# ===================================
+# Power BI REST API
+powerbiclient==2.1.0
+power-bi-api==1.0.0
+
+# ===================================
+# Análise e Visualização
+# ===================================
+# Análise estatística
+scipy==1.11.4
+scikit-learn==1.3.2
+statsmodels==0.14.0
+
+# Visualização
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+bokeh==3.3.1
+
+# Jupyter (notebooks)
+jupyter==1.0.0
+ipython==8.17.2
+notebook==7.0.6
+jupyterlab==4.0.9
+
+# ===================================
+# Utilitários
+# ===================================
+# Variáveis de ambiente
+python-dotenv==1.0.0
+
+# Logging e monitoramento
+loguru==0.7.2
+
+# Requests HTTP
+requests==2.31.0
+httpx==0.25.2
+
+# Utilitários gerais
+python-dateutil==2.8.2
+pytz==2023.3
+
+# ===================================
+# Testes e Qualidade de Código
+# ===================================
+# Testes
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Linting e formatação
+black==23.11.0
+flake8==6.1.0
+pylint==3.0.3
+isort==5.13.2
+
+# Type checking
+mypy==1.7.1
+pylance==1.1.335
+
+# ===================================
+# Processamento de Dados Avançado
+# ===================================
+# Para séries temporais
+statsmodels==0.14.0
+
+# Para processamento paralelo
+dask==2023.12.0
+joblib==1.3.2
+
+# ===================================
+# APIs e Automação
+# ===================================
+# Scheduler de tarefas
+schedule==1.2.0
+APScheduler==3.10.4
+
+# Web scraping (se necessário)
+beautifulsoup4==4.12.2
+selenium==4.14.0
+
+# ===================================
+# Documentação
+# ===================================
+# Documentação automática
+sphinx==7.2.6
+sphinx-rtd-theme==2.0.0
+
+# ===================================
+# Persistência de Dados
+# ===================================
+# Para cache
+redis==5.0.1
+
+# Para arquivos parquet/feather
+pyarrow==14.0.1
+
+# ===================================
+# Segurança e Criptografia
+# ===================================
+cryptography==41.0.7
+
+# ===================================
+# Desenvolvimento
+# ===================================
+# Pre-commit hooks
+pre-commit==3.5.0
+
+# Versionamento
+gitpython==3.1.36
+
+# ===================================
+# Dependências Opcionais
+# ===================================
+# Para análise de redes
+networkx==3.2
+
+# Para processamento de imagens (se usar em dashboard)
+pillow==10.1.0
+
+# Para compressão
+brotli==1.1.0
+zstandard==0.21.0
+
+# Para leitura de formatos especiais
+xlrd==2.0.1
+openpyxl==3.10.10

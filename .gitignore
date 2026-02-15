@@ -1,0 +1,183 @@
+# .gitignore - Transportadora BI Project
+# Arquivos e pastas a ignorar no repositório
+
+# ============================================
+# Arquivos do Sistema Operacional
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ============================================
+# IDE e Editores
+# ============================================
+.vscode/
+.idea/
+.vs/
+.sublime-project
+.sublime-workspace
+*.swp
+*.swo
+.project
+.classpath
+*.code-workspace
+
+# ============================================
+# Power BI Desktop
+# ============================================
+*.pbix
+*.pbit
+*.pbix-rels
+*.pbix.backup
+*.pbixtmp
+.pbi/
+.pbix-rels/
+[Cc]achedData/
+.tmp/
+
+# ============================================
+# Banco de Dados
+# ============================================
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.backup
+*.trn
+
+# SQL Server
+App_Data/
+[Dd]ata/
+*.sql.bak
+*.sqlce
+
+# ============================================
+# Logs e Temporários
+# ============================================
+*.log
+*.Log
+*.logs
+*.tmp
+*.temp
+*.cache
+.tmp/
+/temp/
+/tmp/
+
+# ============================================
+# Configurações Sensíveis
+# ============================================
+secrets.json
+appsettings.local.json
+config.local.json
+credentials.txt
+.env
+.env.local
+.env.*.local
+*.ppk
+*.pem
+*.key
+
+# ============================================
+# Dependências
+# ============================================
+node_modules/
+/packages/
+.npm/
+.eslintcache
+.node_repl_history
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+.venv
+
+# ============================================
+# OS X
+# ============================================
+.AppleDouble
+.LSOverride
+
+# ============================================
+# Windows
+# ============================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================
+# IDE específicas
+# ============================================
+# JetBrains
+.idea/
+*.iws
+*.iml
+*.ipr
+*.jks
+
+# Visual Studio
+.vs/
+obj/
+bin/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+*.code-workspace
+.devcontainer/
+
+# ============================================
+# Arquivos de Build
+# ============================================
+dist/
+build/
+*.egg-info/
+
+# ============================================
+# Misc
+# ============================================
+.classpath
+.c9/
+*.cover
+.hypothesis/
+.pytest_cache/
+.ruby-version
+.ruby-gemset
